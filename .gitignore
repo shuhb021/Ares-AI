@@ -1,0 +1,9 @@
+venv/
+models/
+.env
+__pycache__/
+*.pyc
+*.py.bak
+logs/
+screenshots/
+

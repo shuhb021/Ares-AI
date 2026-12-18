@@ -1,0 +1,25 @@
+{
+  "permission_mode": "standard",
+  "auto_confirm_level2": true,
+  "max_steps_per_task": 10,
+  "timeout_seconds": 15,
+  "audit_log_path": "logs/ares_audit.log",
+  "screenshot_dir": "screenshots",
+  "app_aliases": {
+    "calculator": "calc.exe",
+    "notepad": "notepad.exe",
+    "editor": "code",
+    "vscode": "code",
+    "browser": "chrome",
+    "chrome": "chrome",
+    "edge": "msedge",
+    "explorer": "explorer.exe",
+    "terminal": "wt.exe",
+    "cmd": "cmd.exe",
+    "powershell": "powershell.exe",
+    "settings": "ms-settings:",
+    "paint": "mspaint.exe",
+    "spotify": "spotify"
+  }
+}
+
